@@ -1,0 +1,21 @@
+customer_id,company_name,industry,revenue_bucket,employee_count,country,segment,tenure_years
+C001,Acme Manufacturing Ltd,Manufacturing,Large,2500,United Kingdom,Enterprise,5
+C002,Beta Tech Inc,Technology,Medium,450,United States,Mid-Market,3
+C003,Gamma Pharma SA,Pharmaceuticals,Large,3200,France,Enterprise,8
+C004,Delta Retail Corp,Retail,Medium,890,Germany,Mid-Market,2
+C005,Epsilon Energy LLC,Oil & Gas,Large,5100,United States,Enterprise,12
+C006,Zeta Logistics GmbH,Logistics,Medium,1200,Germany,Mid-Market,4
+C007,Eta Consulting Group,Professional Services,Small,85,United Kingdom,SMB,1
+C008,Theta Healthcare Inc,Healthcare,Large,4200,United States,Enterprise,6
+C009,Iota Foods Co,Food & Beverage,Medium,650,Spain,Mid-Market,3
+C010,Kappa Construction,Construction,Medium,1100,Italy,Mid-Market,4
+C011,Lambda Software AG,Technology,Small,120,Germany,SMB,2
+C012,Mu Financial Services,Financial Services,Large,8000,United Kingdom,Enterprise,15
+C013,Nu Chemicals Ltd,Chemicals,Large,2800,United Kingdom,Enterprise,7
+C014,Xi Automotive,Automotive,Large,5500,Germany,Enterprise,10
+C015,Omicron Retail Group,Retail,Large,3400,France,Enterprise,5
+C016,Pi MedTech,Healthcare,Medium,380,United States,Mid-Market,2
+C017,Rho Energy Partners,Oil & Gas,Medium,950,Netherlands,Mid-Market,4
+C018,Sigma Aerospace,Aerospace,Large,7200,United States,Enterprise,9
+C019,Tau Telecom,Telecommunications,Large,4100,Spain,Enterprise,6
+C020,Upsilon Manufacturing,Manufacturing,Medium,780,Poland,Mid-Market,3

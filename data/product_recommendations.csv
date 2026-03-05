@@ -1,0 +1,21 @@
+customer_id,recommended_product_id,recommendation_reason,propensity_score,similar_customers_with_product
+C001,P006,Similar Enterprise manufacturing clients use Customs & Duties Planning.,0.82,3
+C002,P003,Beta Tech has EU operations; VAT Compliance commonly adopted by Tech segment.,0.78,5
+C003,P004,Gamma Pharma has complex structure; Tax Structuring often bought with Transfer Pricing.,0.85,4
+C004,P002,Retailers in EU often add R&D credits for supply chain innovation.,0.72,6
+C005,P008,Enterprise Oil & Gas clients typically use Group Tax Reporting.,0.88,2
+C006,P004,Logistics groups with multiple entities benefit from Tax Structuring.,0.75,4
+C007,P002,UK SMB professional services often qualify for R&D credits.,0.68,8
+C008,P004,P004 commonly purchased with P001 in Healthcare.,0.84,3
+C009,P002,Food & Beverage with R&D often add R&D Tax Credit.,0.71,5
+C010,P001,Construction with international projects need Transfer Pricing.,0.79,4
+C011,P003,Lambda Software selling in EU should consider VAT Compliance.,0.76,7
+C012,P006,Financial services with global trade use Customs & Duties.,0.81,2
+C013,P004,Chemicals M&A activity drives Tax Structuring demand.,0.83,3
+C014,P008,Automotive groups use Group Tax Reporting for consolidation.,0.86,3
+C015,P002,Large retail with e-commerce often has R&D for digital.,0.74,5
+C016,P001,MedTech with international trials need Transfer Pricing.,0.77,4
+C017,P004,Energy sector often combines P001 and P004.,0.82,3
+C018,P008,Aerospace groups typically use Group Tax Reporting.,0.87,2
+C019,P006,Telecom with equipment imports benefit from Customs planning.,0.80,3
+C020,P003,Manufacturing selling in EU should add VAT Compliance.,0.73,6

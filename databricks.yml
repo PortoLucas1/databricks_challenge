@@ -1,0 +1,73 @@
+# Databricks Asset Bundle: Tax Services Cross-Sales (Genie)
+# Use case: Cross-sales initiative - similar customers + product suggestions
+
+bundle:
+  name: tko_cross_sales
+
+variables:
+  # Set this after creating a Genie space in your workspace and adding the cross_sales tables to it
+  genie_space_id:
+    description: "Genie space ID (create the space in AI/BI Genie, add tables from main.cross_sales schema)"
+    default: ""
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://your-workspace.cloud.databricks.com
+
+resources:
+  schemas:
+    cross_sales_schema:
+      catalog_name: main
+      name: cross_sales
+      comment: "Cross-sales data for tax services (customers, products, subscriptions, recommendations)"
+
+  volumes:
+    cross_sales_data:
+      catalog_name: main
+      schema_name: cross_sales
+      name: cross_sales_data
+      comment: "Raw CSV data for cross-sales ingestion"
+
+  jobs:
+    ingest_cross_sales_data:
+      name: "[Cross-Sales] Ingest CSV to Delta"
+      description: "Loads the 5 cross-sales CSV datasets into Unity Catalog Delta tables"
+      job_clusters:
+        - job_cluster_key: main
+          new_cluster:
+            spark_version: "14.3.x-scala2.12"
+            node_type_id: "Standard_DS3_v2"
+            num_workers: 0
+      tasks:
+        - task_key: load_data
+          job_cluster_key: main
+          spark_python_task:
+            python_file: src/load_cross_sales_data.py
+            parameters:
+              - main
+              - cross_sales
+      max_concurrent_runs: 1
+
+  apps:
+    cross_sales_genie_app:
+      name: cross-sales-genie-app
+      description: "Cross-sales assistant with Genie: find similar customers and product suggestions"
+      source_code_path: app
+      resources:
+        - name: genie-space
+          genie_space:
+            space_id: ${var.genie_space_id}
+            permission: CAN_RUN
+      config:
+        command:
+          - streamlit
+          - run
+          - app.py
+          - --server.port=8080
+          - --server.address=0.0.0.0
+        env:
+          - name: GENIE_SPACE_ID
+            valueFrom: genie-space

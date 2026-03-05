@@ -1,0 +1,11 @@
+# Databricks App runtime config - Genie space is injected via bundle resources
+command:
+  - streamlit
+  - run
+  - app.py
+  - --server.port=8080
+  - --server.address=0.0.0.0
+
+env:
+  - name: GENIE_SPACE_ID
+    valueFrom: genie-space

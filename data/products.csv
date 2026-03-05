@@ -1,0 +1,11 @@
+product_id,product_name,category,description,target_segment,typical_annual_value_usd
+P001,Transfer Pricing Advisory,International Tax,Comprehensive transfer pricing documentation and planning for multinational groups.,Enterprise,120000
+P002,R&D Tax Credit Optimization,R&D Incentives,Identification and documentation of qualifying R&D activities for tax credit claims.,Mid-Market,45000
+P003,VAT Compliance Suite,Indirect Tax,End-to-end VAT registration, returns, and reclaim management across EU.,Mid-Market,28000
+P004,Tax Structuring Advisory,Corporate Tax,M&A and restructuring tax due diligence and optimal holding structures.,Enterprise,95000
+P005,Patent Box Optimization,IP & Incentives,Maximize benefits from intellectual property tax regimes (e.g. UK Patent Box).,Mid-Market,35000
+P006,Customs & Duties Planning,International Tax,Customs classification, origin, and duty optimization for cross-border trade.,Enterprise,58000
+P007,Employee Share Scheme Reporting,Employment Tax,EMI, CSOP, and SAYE reporting and compliance support.,SMB,12000
+P008,Group Tax Reporting,Corporate Tax,Consolidated group tax reporting and provision automation.,Enterprise,75000
+P009,Green Tax Incentives,Sustainability Tax,Claims for green energy, EV, and sustainability-related tax reliefs.,Mid-Market,22000
+P010,State & Local Tax (SALT),Domestic Tax,Multi-state nexus studies and SALT compliance and planning.,Mid-Market,32000
